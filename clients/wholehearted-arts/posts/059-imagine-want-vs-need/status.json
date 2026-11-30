@@ -1,0 +1,28 @@
+{
+  "platforms": {
+    "linkedin": {
+      "status": "review-ready",
+      "buffer_draft_post_id": "6b0d67df7714fd9ee184a352",
+      "buffer_scheduling_type": "automatic",
+      "buffer_channel_id": "6a74f43399afb4434915623a",
+      "buffer_verified": {"status": "draft", "dueAt": null, "sentAt": null, "sharedNow": false}
+    },
+    "instagram": {
+      "status": "review-ready",
+      "buffer_draft_post_id": "6b0d67e866b73fc7a0a0b58d",
+      "buffer_scheduling_type": "automatic",
+      "buffer_channel_id": "6a74f44c99afb44349156296",
+      "buffer_verified": {"status": "draft", "dueAt": null, "sentAt": null, "sharedNow": false}
+    },
+    "facebook": {
+      "status": "not-needed",
+      "note": "Instagram cross-posts automatically to the Facebook Page as of 2026-09-30; no separate Facebook post produced or staged."
+    }
+  },
+  "history": [
+    {
+      "timestamp": "2026-11-30",
+      "event": "Automated run (scheduled routine 'WholeheartedArts Content Pipeline'). Painting selection: catalog used_count tied (Atelier 7 / Studio 7); tiebreak (collection not used for most recent post, 058=Studio) pointed to Atelier. Reconciled Atelier's unused list against actual post folders and confirmed it is still exhausted of non-flagged candidates (now at least the 22nd consecutive run, 039-059) -- 10 of its 11 'unused' catalog entries already have post folders, and the sole genuinely-unused one, 'Let Our Light Continue to Shine', is an explicit Israel/Hanukkah blessing piece, excluded again as politically-adjacent. Fell back to Studio Collection, as every run has since 039. Within Studio, additionally excluded (no caution_note, but judged unsuitable): 'I Am Still Standing' and 'President Trump Portrait' (explicit political subjects), 'Disassembled Grace' (feminism-critique framing, politically adjacent), 'Happy Hanukkah' (same theme as the excluded Atelier piece), 'Eyes of Fear - War' (war/violence imagery, off-pillar). 'Where the Walls Remember' skipped per its own explicit NEEDS HUMAN DECISION caution_note (Holocaust). 'Creation Genesis 1:1-2' skipped as already used (post 051, under a different catalog title). Selected 'Imagine' (SKU SQ7935294, Studio Collection, $400 list / $250 marked ON SALE at snapshot time -- unverified, flagged -- '1 in stock' at snapshot time) for its substantive, explicitly on-pillar artist description (want vs. need, self-indulgence vs. responsibility, framed as a call from God) over several other clean candidates (Tell Me Your Story, The Language Beneath the Noise, What the Body Remembers). No chosen_images field exists for this entry, nor for any Studio Collection entry currently (all 11 curated chosen_images entries are in Atelier) -- used primary_image_url for both platforms, flagged NEEDS HUMAN DECISION. Image download blocked by sandbox egress (images.squarespace-cdn.com CONNECT tunnel 403, tested once, not retried); raw image URL passed straight to Buffer for both platforms, uncropped -- Buffer's own servers fetched it successfully (2500x2172px, landscape). Both LinkedIn and Instagram drafts passed their own platform review with no revision needed (one emoji removed from the Instagram hook during review to match the provisional minimal-emoji brand-voice default). Fact-check found no UNSUPPORTED claims on either platform; one NEEDS SOFTENING item (generic first-person reflection lines not explicitly confirmed by Agata) carried into package-review.md as a NEEDS HUMAN DECISION item rather than removed. Four NEEDS HUMAN DECISION items recorded in package-review.md: (1) the now-22-run Atelier-exhaustion pattern, still never put to Agata as an explicit choice -- most urgent, recommend regenerating the catalog's Atelier used list or retiring the 50/50 balancing rule, (2) no chosen_images curation exists for any Studio Collection entry, (3) image not visually verified or cropped due to egress failure, (4) generic first-person reflection lines not explicitly confirmed as true to Agata. Pushed both LinkedIn and Instagram to Buffer as verified real drafts (6b0d67df7714fd9ee184a352 / 6b0d67e866b73fc7a0a0b58d), both confirmed via get_post: status draft, dueAt null, sentAt null, sharedNow false, schedulingType automatic. No Facebook post or Buffer Idea created for any platform. Nothing approved, scheduled, or published by this run."
+    }
+  ]
+}
