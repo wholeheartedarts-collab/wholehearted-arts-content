@@ -1,0 +1,28 @@
+{
+  "platforms": {
+    "linkedin": {
+      "status": "review-ready",
+      "buffer_draft_post_id": "6b12ad49e611dfba031e34f4",
+      "buffer_scheduling_type": "automatic",
+      "buffer_channel_id": "6a74f43399afb4434915623a",
+      "buffer_verified": {"status": "draft", "dueAt": null, "sentAt": null, "sharedNow": false}
+    },
+    "instagram": {
+      "status": "review-ready",
+      "buffer_draft_post_id": "6b12ad547c1731ef54a1fd62",
+      "buffer_scheduling_type": "automatic",
+      "buffer_channel_id": "6a74f44c99afb44349156296",
+      "buffer_verified": {"status": "draft", "dueAt": null, "sentAt": null, "sharedNow": false}
+    },
+    "facebook": {
+      "status": "not-needed",
+      "note": "Instagram cross-posts automatically to the Facebook Page as of 2026-09-30; no separate Facebook post produced or staged."
+    }
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-04",
+      "event": "Automated run (scheduled routine 'WholeheartedArts Content Pipeline'). Painting selection: catalog used_count tied (Atelier 7 / Studio 7); tiebreak (collection not used for most recent post, 060=Studio) pointed to Atelier. Reconciled Atelier's unused list against actual post folders and confirmed it is still exhausted of non-flagged candidates (now the 24th consecutive run, 039-061) -- 10 of its 11 'unused' catalog entries already have post folders under different exact titles, and the sole genuinely-unused one, 'Let Our Light Continue to Shine', is an explicit Israel/Hanukkah blessing piece, excluded again as politically-adjacent. Fell back to Studio Collection, as every run has since 039. This is NEEDS HUMAN DECISION item #1 for this run -- never yet put to Agata as an explicit choice to regenerate the catalog or retire the 50/50 balancing rule, now 24 runs deep. Within Studio, selected 'What the Body Remembers' (SKU SQ5057810, $1780 list, no sale, 1 in stock, no caution_note, no price_note/availability_note) over several deprioritized candidates that were either sold out (All the Love We Need, Deep Blue Love, Floral Symphony, Heart Filled with Sunrise, Inner Wisdom, Quiet Company, Finding Light in the Darkness- Prayerful Rose #1), not currently visible on the storefront (Tell Me Your Story, The Language Beneath the Noise), already used under a stale catalog entry (Finding Light in the Darkness # 2 -> post 038), or excluded as political/politically-adjacent/sensitive-without-narrative (I Am Still Standing, President Trump Portrait, Disassembled Grace, Happy Hanukkah, Eyes of Fear - War, Gaslighted) or caution-flagged (Where the Walls Remember). No scripture or external fact required verification for this topic -- the piece's own shop description (memory, the body, feeling) was the sole source, used as-is with no invented personal story or clinical/therapeutic framing (explicitly avoided per research.md's risk note). Both LinkedIn and Instagram drafts passed their own platform review on first pass, no revision needed. Fact-check found no UNSUPPORTED claims. No chosen_images field exists for this entry (only two plain product photos, neither a styled room mockup) -- used primary_image_url (catalog image index 0, portrait view) for both platforms, flagged NEEDS HUMAN DECISION (item #3) that a human should decide whether to add a mockup for this painting later. Image download blocked by sandbox egress (images.squarespace-cdn.com CONNECT tunnel 403, tested once, not retried); raw primary_image_url passed straight to Buffer for both platforms, uncropped and not visually verified -- alt text based on the catalog's written description only, flagged NOT VISUALLY VERIFIED in both alt-text files (NEEDS HUMAN DECISION item #2). Pushed both LinkedIn and Instagram to Buffer as verified real drafts (see buffer_draft_post_id below), both confirmed via get_post: status draft, dueAt null, sentAt null, sharedNow false, schedulingType automatic. No Facebook post or Buffer Idea created for any platform. Nothing approved, scheduled, or published by this run."
+    }
+  ]
+}
