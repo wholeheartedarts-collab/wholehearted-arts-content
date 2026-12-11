@@ -1,0 +1,3 @@
+Image: primary_image_url (catalog), passed through to Buffer as-is — NOT downloaded/cropped (sandbox egress to images.squarespace-cdn.com blocked, HTTP 403 via proxy tunnel). NOT visually verified.
+
+Alt text: A small mixed-media artwork titled "Mother" by Agata May'kowska, combining fabric and acrylic paint on a 10 by 8 inch unframed surface. The piece is part of the Studio Collection and is described by the artist as built around Psalm 139 as a prayer for mothers. This description is based on the product listing's stated medium and size, not direct visual inspection of the image — no alt text or detailed visual description was available from the source site for this photo, so specific color, composition, or imagery cannot be confirmed here.
