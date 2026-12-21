@@ -1,0 +1,3 @@
+Image: primary_image_url (catalog index 0) — passed through to Buffer as a raw URL, not downloaded/cropped (sandbox egress to images.squarespace-cdn.com blocked; consistent with every run since 063). NOT VISUALLY VERIFIED by this session.
+
+Alt text: A mixed-media painting titled "The Key Within," in warm earth tones with layered texture and fractured marks cutting across the surface. A solitary figure stands before a barred opening, painted with traces of light breaking through the texture. A small key is depicted near the figure's head rather than in the barred opening, set apart in the composition as the work's central symbol. Framed in a black frame; 20 by 10 inches, mixed media on canvas.
